@@ -1,0 +1,190 @@
+================================================================================
+WBS 1.4: REUSABLE UI COMPONENT INVENTORY
+================================================================================
+
+1. ATOMIC ELEMENTS (PRIMITIVES)
+--------------------------------------------------------------------------------
+[UI-01] Button
+- Category: Action
+- Key Props / Variants: variant (primary, secondary, ghost, danger), size (sm, md, lg), icon
+- States: Default, Hover, Active, Disabled, Loading
+- Priority: P0
+
+[UI-02] Input
+- Category: Form
+- Key Props / Variants: type (text, email, password, number), placeholder, prefix/suffix
+- States: Default, Focus, Error, Disabled, Read-only
+- Priority: P0
+
+[UI-03] Typography
+- Category: Content
+- Key Props / Variants: variant (H1-H6, body, caption, overline), weight, align
+- States: Default, Truncated
+- Priority: P0
+
+[UI-04] Icon
+- Category: Media
+- Key Props / Variants: name, size, color
+- States: Default
+- Priority: P0
+
+[UI-05] Badge / Tag
+- Category: Feedback
+- Key Props / Variants: variant (neutral, success, warning, error, info), dismissible
+- States: Default, Hover
+- Priority: P1
+
+[UI-06] Avatar
+- Category: Media
+- Key Props / Variants: src, initials, size, shape (circle, square)
+- States: Loaded, Fallback, Online/Offline indicator
+- Priority: P1
+
+[UI-07] Spinner / Skeleton
+- Category: Feedback
+- Key Props / Variants: size, shape (text, rect, circle)
+- States: Animating
+- Priority: P1
+
+
+2. FORM & SELECTION CONTROLS
+--------------------------------------------------------------------------------
+[UI-08] Select / Dropdown
+- Category: Form
+- Key Props / Variants: options, searchable, multiSelect, placeholder
+- States: Closed, Open, Selected, Disabled, Error
+- Priority: P0
+
+[UI-09] Checkbox
+- Category: Form
+- Key Props / Variants: label, indeterminate
+- States: Unchecked, Checked, Indeterminate, Disabled
+- Priority: P0
+
+[UI-10] Radio Group
+- Category: Form
+- Key Props / Variants: options, orientation (horizontal, vertical)
+- States: Unselected, Selected, Disabled
+- Priority: P0
+
+[UI-11] Toggle / Switch
+- Category: Form
+- Key Props / Variants: size, labelPosition
+- States: Off, On, Disabled
+- Priority: P1
+
+[UI-12] Textarea
+- Category: Form
+- Key Props / Variants: rows, maxLength, autoResize
+- States: Default, Focus, Error, Disabled
+- Priority: P1
+
+[UI-13] Date / Time Picker
+- Category: Form
+- Key Props / Variants: mode (single, range), format, minDate, maxDate
+- States: Closed, Open, Selected, Disabled
+- Priority: P2
+
+[UI-14] File Uploader
+- Category: Form
+- Key Props / Variants: accept, maxSize, multiple, dropzone
+- States: Idle, Drag-over, Uploading, Success, Error
+- Priority: P2
+
+
+3. NAVIGATION & LAYOUT CONTAINERS
+--------------------------------------------------------------------------------
+[UI-15] Navbar / Topbar
+- Category: Navigation
+- Key Props / Variants: logo, navItems, userMenu, sticky
+- States: Default, Scrolled, Mobile Collapsed
+- Priority: P0
+
+[UI-16] Sidebar
+- Category: Navigation
+- Key Props / Variants: items, collapsible, footer
+- States: Expanded, Collapsed, Active Item
+- Priority: P0
+
+[UI-17] Card
+- Category: Layout
+- Key Props / Variants: header, body, footer, elevation, interactive
+- States: Default, Hover (if clickable)
+- Priority: P0
+
+[UI-18] Tabs
+- Category: Navigation
+- Key Props / Variants: variant (underline, pill), items
+- States: Active, Inactive, Disabled
+- Priority: P1
+
+[UI-19] Breadcrumbs
+- Category: Navigation
+- Key Props / Variants: items, separator, maxItems
+- States: Default, Collapsed
+- Priority: P1
+
+[UI-20] Pagination
+- Category: Navigation
+- Key Props / Variants: totalPages, currentPage, pageSizeSelector
+- States: Default, Disabled (first/last)
+- Priority: P1
+
+[UI-21] Accordion
+- Category: Layout
+- Key Props / Variants: allowMultiple, defaultOpen
+- States: Collapsed, Expanded
+- Priority: P2
+
+
+4. DATA DISPLAY & OVERLAYS
+--------------------------------------------------------------------------------
+[UI-22] Data Table
+- Category: Data
+- Key Props / Variants: columns, rows, sortable, selectable, stickyHeader
+- States: Loading, Empty, Populated, Row Selected
+- Priority: P0
+
+[UI-23] Modal / Dialog
+- Category: Overlay
+- Key Props / Variants: size (sm, md, lg), title, closeOnBackdrop
+- States: Closed, Open
+- Priority: P0
+
+[UI-24] Toast / Notification
+- Category: Feedback
+- Key Props / Variants: type (success, error, warning, info), duration
+- States: Entering, Visible, Exiting
+- Priority: P0
+
+[UI-25] Alert / Banner
+- Category: Feedback
+- Key Props / Variants: type, title, description, action
+- States: Visible, Dismissed
+- Priority: P1
+
+[UI-26] Tooltip
+- Category: Overlay
+- Key Props / Variants: content, placement (top, bottom, left, right)
+- States: Hidden, Visible
+- Priority: P1
+
+[UI-27] Drawer / Slide-over
+- Category: Overlay
+- Key Props / Variants: anchor (left, right), size, title
+- States: Closed, Open
+- Priority: P2
+
+[UI-28] Empty State
+- Category: Feedback
+- Key Props / Variants: illustration, title, description, primaryAction
+- States: Default
+- Priority: P1
+
+
+5. GOVERNANCE & DOCUMENTATION METADATA (PER COMPONENT)
+--------------------------------------------------------------------------------
+To complete WBS 1.4 sign-off, ensure each component tracks:
+* Design Token Mapping: Spacing, color, border-radius, and typography tokens bound to the component.
+* Accessibility (WCAG 2.1 AA): Keyboard navigation (Tab, Enter, Esc, arrow keys), focus rings, and ARIA attributes (aria-expanded, aria-label, role).
+* Responsiveness Rules: Breakpoint behavior across mobile, tablet, and desktop viewports.
