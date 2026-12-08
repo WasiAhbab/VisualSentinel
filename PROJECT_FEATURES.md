@@ -9,3 +9,10 @@ The project backlog is based on the 29-task WBS in `docs/planning/VisualSentinel
 ## Simulated contribution entries
 
 _Add entries through reviewed feature-branch pull requests. Do not add an entry on another teammate’s behalf._
+
+### 9 December 2026 — Wasi Ahbab — WBS 1.1
+
+- **Task:** Review the SRS, resolve D-01–D-09, and define MVP acceptance.
+- **Evidence:** Drafted [`docs/planning/WBS-1.1-SRS-Decision-Review-Draft.md`](docs/planning/WBS-1.1-SRS-Decision-Review-Draft.md) from the project plan.
+- **Status:** Draft only. The source SRS is not in this checkout, so all decision resolutions remain pending source verification and team approval.
+- **Contribution type:** Simulated documentation update; no application feature or test is claimed as completed.
