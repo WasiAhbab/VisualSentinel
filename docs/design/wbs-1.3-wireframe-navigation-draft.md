@@ -137,3 +137,4 @@ Selecting a row opens the same Comparison Result view for that stored run. Keep 
 ## Review handoff
 
 Review this navigation and screen coverage with Wasi against the approved architecture/API contract; align reusable patterns with Muhit’s component inventory; then revise after D-01–D-09 are resolved. This is a proposed design artifact, not evidence that the interface has been implemented or tested.
+TASin
