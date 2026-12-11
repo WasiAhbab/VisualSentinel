@@ -1,0 +1,108 @@
+====================================================================
+VisualSentinel — WBS 2.6 Responsive Baseline Layouts & UI States
+====================================================================
+Owner: Muhit
+WBS: 2.6 — Add responsive baseline layouts and loading, empty and error states
+Date: 11 December 2026
+Status: IN PROGRESS / DRAFT SPECIFICATION (Code & tests not yet completed)
+
+--------------------------------------------------------------------
+1. PURPOSE & ALIGNMENT
+--------------------------------------------------------------------
+Ensure the baseline preview, confirmation, and status views work
+cleanly across desktop, tablet, and mobile viewports, and provide
+clear UI feedback for loading, empty, and error states.
+
+Aligned with:
+  - WBS 1.3 Wireframe and Navigation Draft (Page Detail -> Capture
+    baseline -> Baseline preview / confirmation)
+  - WBS 1.4 Reusable UI Component Inventory (Card, Button, Badge,
+    Alert/Feedback states)
+  - WBS 2.3 Reusable UI Components
+
+Note: Policy-dependent values and actions tied to SRS decisions
+D-01–D-09 remain flexible until confirmed in design review.
+
+--------------------------------------------------------------------
+2. RESPONSIVE BASELINE LAYOUTS
+--------------------------------------------------------------------
+
+[1] DESKTOP (>= 1024px)
+- Multi-column or structured split layout:
+    * Primary area: Baseline image/screenshot preview container
+    * Side/header panel: Page metadata, baseline version/status badge,
+      and confirmation actions ("Confirm baseline", "Cancel" / "Recapture")
+- Maintain clear aspect ratio and scroll/zoom containment so large
+  screenshots do not break the page layout.
+
+[2] TABLET (768px – 1023px)
+- Stacked or compact two-section layout:
+    * Top: Page metadata + status badge
+    * Middle: Full-width baseline preview container
+    * Bottom: Sticky or clearly aligned action bar for confirmation
+
+[3] MOBILE (< 768px)
+- Single-column stacked layout with full-width buttons.
+- Preview image scales cleanly inside its card without horizontal
+  page overflow.
+- Primary confirmation action remains easy to reach without awkward
+  scrolling.
+
+--------------------------------------------------------------------
+3. REQUIRED UI STATES
+--------------------------------------------------------------------
+
+[1] LOADING STATE
+- Trigger: Fetching existing baseline data or generating a new
+  baseline capture preview.
+- UI Behavior:
+    * Display skeleton placeholder matching the preview card and
+      metadata layout, or a centered spinner with status text
+      (e.g., "Loading baseline..." / "Capturing baseline preview...").
+    * Disable confirm/save actions while loading to prevent duplicate
+      submissions.
+
+[2] EMPTY STATE
+- Trigger: A registered page has no approved baseline captured yet.
+- UI Behavior:
+    * Display a clear empty-state container inside the baseline card
+      (e.g., "No baseline captured yet for this page.").
+    * Provide a direct primary action button ("Capture baseline") so
+      the user knows the exact next step.
+
+[3] ERROR STATE
+- Trigger: Baseline fetch fails, capture times out, or image fails
+  to render.
+- UI Behavior:
+    * Display an inline error banner/card explaining what went wrong
+      in plain language.
+    * Provide a clear "Retry" button (and optional "Back to Page
+      Detail" link) so the user can recover without refreshing the app.
+
+[4] CONFIRMATION / SAVE ACTION STATE
+- Trigger: User approves/saves a captured baseline.
+- UI Behavior:
+    * Show submitting/saving indicator on the confirm button.
+    * Display clear success feedback or inline save error if the
+      request fails.
+
+--------------------------------------------------------------------
+4. ACCESSIBILITY & QUALITY BASELINE
+--------------------------------------------------------------------
+- Use semantic landmarks and headings for baseline sections.
+- Announce loading and error status updates cleanly (e.g., aria-live
+  regions for alerts/errors).
+- Ensure all action buttons ("Capture baseline", "Confirm", "Retry")
+  are keyboard accessible with visible focus states.
+- Provide meaningful alt text for baseline preview images.
+
+--------------------------------------------------------------------
+5. CURRENT PROGRESS & NEXT STEPS (11 DEC 2026)
+--------------------------------------------------------------------
+[x] Draft WBS 2.6 responsive baseline layout & UI state specification
+[ ] Build responsive layout for baseline preview and confirmation views
+[ ] Implement loading state (skeleton/spinner)
+[ ] Implement empty state with "Capture baseline" guidance
+[ ] Implement error state with message and retry action
+[ ] Verify layout across desktop, tablet, and mobile breakpoints
+[ ] Push final code and open PR to dev
