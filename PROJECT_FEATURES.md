@@ -16,3 +16,10 @@ _Add entries through reviewed feature-branch pull requests. Do not add an entry 
 - **Evidence:** Drafted [`docs/planning/WBS-1.1-SRS-Decision-Review-Draft.md`](docs/planning/WBS-1.1-SRS-Decision-Review-Draft.md) from the project plan.
 - **Status:** Draft only. The source SRS is not in this checkout, so all decision resolutions remain pending source verification and team approval.
 - **Contribution type:** Simulated documentation update; no application feature or test is claimed as completed.
+
+### 11 December 2026 — Wasi Ahbab — WBS 2.1
+
+- **Task:** Registry create, read, update, and delete operations; input validation; database persistence; and safe capture.
+- **Evidence:** This dated WBS 2.1 task record in `PROJECT_FEATURES.md`.
+- **Status:** In progress. This entry records the assigned task and its scope; it does not claim that the backend, database, or capture functionality has been implemented.
+- **Contribution type:** Simulated documentation update, pending instructor confirmation on whether application implementation is required.
