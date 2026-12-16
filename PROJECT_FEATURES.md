@@ -55,3 +55,11 @@ _Add entries through reviewed feature-branch pull requests. Do not add an entry 
 - **Evidence:** [Draft design](docs/planning/WBS-3.5-Run-Workflow-Design.md).
 - **Status:** Design notes prepared for review. Application implementation and testing are not claimed.
 - **Contribution type:** Simulated documentation update.
+
+### 16 December 2026 — Wasi Ahbab — WBS 4.1
+
+- **Scheduled:** 16 December 2026
+- **Task:** History API, retention rules, report UI and export.
+- **Evidence:** [Draft design](docs/planning/WBS-4.1-History-Reporting-Design.md).
+- **Status:** Design notes prepared for review. Application implementation and testing are not claimed.
+- **Contribution type:** Simulated documentation update.
