@@ -47,3 +47,11 @@ _Add entries through reviewed feature-branch pull requests. Do not add an entry 
 - **Evidence:** [Draft design](docs/planning/WBS-3.2-Comparison-Design.md).
 - **Status:** Design notes prepared for review. Application implementation and testing are not claimed.
 - **Contribution type:** Simulated documentation update.
+
+### 16 December 2026 — Wasi Ahbab — WBS 3.5
+
+- **Scheduled:** 15 December 2026
+- **Task:** Frontend run workflow and backend capture/comparison integration.
+- **Evidence:** [Draft design](docs/planning/WBS-3.5-Run-Workflow-Design.md).
+- **Status:** Design notes prepared for review. Application implementation and testing are not claimed.
+- **Contribution type:** Simulated documentation update.
