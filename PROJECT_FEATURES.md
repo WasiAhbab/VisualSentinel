@@ -39,3 +39,11 @@ _Add entries through reviewed feature-branch pull requests. Do not add an entry 
 - **Evidence:** [Draft design](docs/planning/WBS-3.1-Current-Capture-Design.md).
 - **Status:** Design notes prepared for review. Application implementation and testing are not claimed.
 - **Contribution type:** Simulated documentation update.
+
+### 16 December 2026 — Wasi Ahbab — WBS 3.2
+
+- **Scheduled:** 13–14 December 2026
+- **Task:** Comparison engine, threshold, diff and run persistence API.
+- **Evidence:** [Draft design](docs/planning/WBS-3.2-Comparison-Design.md).
+- **Status:** Design notes prepared for review. Application implementation and testing are not claimed.
+- **Contribution type:** Simulated documentation update.
