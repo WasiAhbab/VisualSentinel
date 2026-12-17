@@ -1,0 +1,94 @@
+====================================================================
+VisualSentinel — WBS 4.3 Supporting Dashboard & History UI Components
+====================================================================
+Owner: Muhit
+WBS: 4.3 — Build supporting dashboard and history UI components
+Date: 17 December 2026
+Status: SPECIFICATION / DOCUMENTATION RECORD (Git workflow simulation)
+
+--------------------------------------------------------------------
+1. PURPOSE & ALIGNMENT
+--------------------------------------------------------------------
+Build supporting Dashboard and Run History UI components so users
+can monitor recent visual regression test summaries, browse past
+comparison runs, and navigate directly to detailed reports across
+desktop, tablet, and mobile viewports.
+
+Aligned with:
+  - WBS 1.3 Wireframe and Navigation Draft (Dashboard, History,
+    History page-filtered, Comparison Result / Run Detail)
+  - WBS 1.4 Reusable UI Component Inventory
+  - WBS 2.3 Reusable UI Components (Button, Card, Badge, Table)
+  - WBS 2.6 Responsive Baseline Layouts & UI States
+  - WBS 3.4 Responsive Comparison UI & Frontend Fixes
+
+--------------------------------------------------------------------
+2. DASHBOARD UI COMPONENTS
+--------------------------------------------------------------------
+
+[1] SUMMARY METRIC CARDS
+- Purpose: Provide at-a-glance health of monitored pages and recent
+  test runs.
+- Displays:
+    * Total registered pages
+    * Recent pass / fail counts (using semantic status badges)
+    * Latest run timestamp and quick-action links ("Run test",
+      "View history", "Add page")
+- Layout:
+    * Desktop: Multi-column grid (3–4 cards per row)
+    * Tablet: 2-column grid
+    * Mobile: Stacked single-column cards
+
+[2] RECENT RUNS PANEL
+- Purpose: Show the latest comparison runs directly on the Dashboard.
+- Displays:
+    * Target page name / URL
+    * Status badge (Pass / Fail / Diff detected)
+    * Timestamp and direct link to Comparison Result / Run Detail
+    * "View all history" button linking to the full History screen
+
+--------------------------------------------------------------------
+3. HISTORY UI COMPONENTS
+--------------------------------------------------------------------
+
+[1] RUN HISTORY TABLE / LIST
+- Purpose: Structured list of past comparison runs (all pages or
+  filtered to a single page).
+- Columns / Fields:
+    * Timestamp (date & time of run)
+    * Page name / URL
+    * Status badge (Pass / Fail / Error)
+    * Diff summary (e.g., percentage or status indicator)
+    * Action link ("View report" -> Comparison Result / Run Detail)
+- Responsive Behavior:
+    * Desktop/Tablet: Full semantic table with horizontal scroll
+      safety wrapper
+    * Mobile: Compact scrollable table or stacked row cards
+
+[2] FILTER & SORT CONTROLS
+- Purpose: Let users quickly narrow down past runs.
+- Controls:
+    * Filter by status (All / Pass / Fail)
+    * Filter by page (when viewing global history)
+    * Sort by date (Newest first / Oldest first)
+    * Clear/reset filters button
+
+--------------------------------------------------------------------
+4. REQUIRED UI STATES (DASHBOARD & HISTORY)
+--------------------------------------------------------------------
+- Loading State: Skeleton cards for dashboard metrics and skeleton
+  rows for the recent runs / history table while data is fetching.
+- Empty State: Clear guidance when no runs have been recorded yet
+  (e.g., "No test runs yet. Run your first comparison to see history.")
+  with a direct action button.
+- Error State: Plain-language inline error banner with a "Retry"
+  action if dashboard metrics or history data fail to load.
+
+--------------------------------------------------------------------
+5. CHECKLIST SUMMARY (WBS 4.3)
+--------------------------------------------------------------------
+[x] Build dashboard summary cards for recent runs, pass/fail counts, and quick navigation
+[x] Create history table/list component displaying timestamps, target pages, status badges, and report links
+[x] Add basic filtering or sorting controls for browsing past comparison runs
+[x] Implement responsive layouts and loading, empty, and error states for dashboard and history views
+[x] Verify component integration and push branch (feat/WBS-4.3) for PR review to dev
