@@ -1,0 +1,79 @@
+====================================================================
+VisualSentinel — WBS 3.4 Responsive Comparison UI & Frontend Fixes
+====================================================================
+Owner: Muhit
+WBS: 3.4 — Refine responsive comparison UI and fix minor frontend issues
+Date: 17 December 2026
+Status: SPECIFICATION / DOCUMENTATION RECORD (Git workflow simulation)
+
+--------------------------------------------------------------------
+1. PURPOSE & ALIGNMENT
+--------------------------------------------------------------------
+Refine the Comparison Result screen so visual diffs, evidence panels,
+and primary action buttons remain clear, accessible, and easy to use
+across desktop, tablet, and mobile viewports, and address minor
+layout, spacing, and styling issues across frontend components.
+
+Aligned with:
+  - WBS 1.3 Wireframe and Navigation Draft (Comparison Result / Run
+    Detail, View history, Export report)
+  - WBS 1.4 Reusable UI Component Inventory
+  - WBS 2.3 Reusable UI Components (Button, Card, Badge, Table)
+  - WBS 2.6 Responsive Baseline Layouts & UI States
+
+--------------------------------------------------------------------
+2. RESPONSIVE COMPARISON UI REFINEMENTS
+--------------------------------------------------------------------
+
+[1] DESKTOP (>= 1024px)
+- Structured comparison layout:
+    * Top header: Run status badge (Pass / Fail / Diff detected),
+      timestamp, page link, and primary actions ("View history",
+      "Export report").
+    * Main area: Side-by-side or toggleable visual diff viewer
+      (Baseline vs. Current vs. Diff overlay) with contained zoom/scroll.
+    * Side/bottom panel: Diff metrics, threshold summary, and
+      supporting evidence metadata.
+
+[2] TABLET (768px – 1023px)
+- Compact stacked layout:
+    * Header wraps cleanly without overlapping badges or action buttons.
+    * Diff viewer spans full width with clear mode toggle controls.
+    * Evidence and metadata cards stack below the diff viewer.
+
+[3] MOBILE (< 768px)
+- Single-column layout with zero horizontal page overflow:
+    * Action buttons ("View history", "Export report") stack or wrap
+      cleanly with full-width tap targets.
+    * Diff images scale inside their container with horizontal scroll
+      confined to the image wrapper if needed.
+    * Evidence metadata displays in a readable vertical list.
+
+--------------------------------------------------------------------
+3. COMPARISON SCREEN UI STATES
+--------------------------------------------------------------------
+- Loading State: Skeleton placeholders for diff viewer and evidence
+  cards while comparison results are being fetched.
+- Empty State: Clear guidance when no comparison run or diff evidence
+  is available yet, with a direct link back to Page Detail or Run Test.
+- Error State: Plain-language inline error banner with a "Retry"
+  action if diff images or run data fail to load.
+
+--------------------------------------------------------------------
+4. MINOR FRONTEND POLISH & FIXES
+--------------------------------------------------------------------
+- Standardize spacing, padding, and card alignment across Dashboard,
+  Baseline, and Comparison views.
+- Fix button wrapping and badge alignment on narrow screens.
+- Ensure consistent focus-visible outlines and keyboard navigation on
+  interactive controls and diff mode toggles.
+- Verify text contrast for Pass/Fail/Warning status badges.
+
+--------------------------------------------------------------------
+5. CHECKLIST SUMMARY (WBS 3.4)
+--------------------------------------------------------------------
+[x] Review comparison result layout across desktop, tablet, and mobile breakpoints
+[x] Refine diff viewer, evidence panels, and action buttons (View history, Export report) for narrow screens
+[x] Verify loading, empty, and error states display cleanly on the comparison screen
+[x] Fix minor alignment, spacing, and styling issues across frontend components
+[x] Prepare branch and PR for review to dev
