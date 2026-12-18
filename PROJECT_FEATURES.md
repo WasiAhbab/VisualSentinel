@@ -63,3 +63,13 @@ _Add entries through reviewed feature-branch pull requests. Do not add an entry 
 - **Evidence:** [Draft design](docs/planning/WBS-4.1-History-Reporting-Design.md).
 - **Status:** Design notes prepared for review. Application implementation and testing are not claimed.
 - **Contribution type:** Simulated documentation update.
+
+### 18 December 2026 — Wasi Ahbab — WBS 4.4
+
+- **Scheduled:** 17 December 2026
+- **Task:** Integrate reporting UI and backend; harden URL and private storage controls.
+- **Evidence:** [Reporting integration and security review](docs/planning/WBS-4.4-Reporting-Integration-and-Security.md).
+- **Status:** Draft integration contract, access controls and planned verification prepared for review. Application integration and testing are not claimed.
+- **Contribution type:** Simulated documentation update.
+
+December 18 is a rest day in the project schedule. This entry records the preparation date for WBS 4.4.
