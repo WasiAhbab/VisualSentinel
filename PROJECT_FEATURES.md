@@ -23,3 +23,53 @@ _Add entries through reviewed feature-branch pull requests. Do not add an entry 
 - **Evidence:** This dated WBS 2.1 task record in `PROJECT_FEATURES.md`.
 - **Status:** In progress. This entry records the assigned task and its scope; it does not claim that the backend, database, or capture functionality has been implemented.
 - **Contribution type:** Simulated documentation update, pending instructor confirmation on whether application implementation is required.
+
+### 16 December 2026 — Wasi Ahbab — WBS 2.4
+
+- **Scheduled:** 12 December 2026
+- **Task:** Baseline UI, API, private storage and versioning.
+- **Evidence:** [Draft design](docs/planning/WBS-2.4-Baseline-Design.md).
+- **Status:** Design notes prepared for review. Application implementation and testing are not claimed.
+- **Contribution type:** Simulated documentation update.
+
+### 16 December 2026 — Wasi Ahbab — WBS 3.1
+
+- **Scheduled:** 13 December 2026
+- **Task:** Current capture and controlled fixtures.
+- **Evidence:** [Draft design](docs/planning/WBS-3.1-Current-Capture-Design.md).
+- **Status:** Design notes prepared for review. Application implementation and testing are not claimed.
+- **Contribution type:** Simulated documentation update.
+
+### 16 December 2026 — Wasi Ahbab — WBS 3.2
+
+- **Scheduled:** 13–14 December 2026
+- **Task:** Comparison engine, threshold, diff and run persistence API.
+- **Evidence:** [Draft design](docs/planning/WBS-3.2-Comparison-Design.md).
+- **Status:** Design notes prepared for review. Application implementation and testing are not claimed.
+- **Contribution type:** Simulated documentation update.
+
+### 16 December 2026 — Wasi Ahbab — WBS 3.5
+
+- **Scheduled:** 15 December 2026
+- **Task:** Frontend run workflow and backend capture/comparison integration.
+- **Evidence:** [Draft design](docs/planning/WBS-3.5-Run-Workflow-Design.md).
+- **Status:** Design notes prepared for review. Application implementation and testing are not claimed.
+- **Contribution type:** Simulated documentation update.
+
+### 16 December 2026 — Wasi Ahbab — WBS 4.1
+
+- **Scheduled:** 16 December 2026
+- **Task:** History API, retention rules, report UI and export.
+- **Evidence:** [Draft design](docs/planning/WBS-4.1-History-Reporting-Design.md).
+- **Status:** Design notes prepared for review. Application implementation and testing are not claimed.
+- **Contribution type:** Simulated documentation update.
+
+### 18 December 2026 — Wasi Ahbab — WBS 4.4
+
+- **Scheduled:** 17 December 2026
+- **Task:** Integrate reporting UI and backend; harden URL and private storage controls.
+- **Evidence:** [Reporting integration and security review](docs/planning/WBS-4.4-Reporting-Integration-and-Security.md).
+- **Status:** Draft integration contract, access controls and planned verification prepared for review. Application integration and testing are not claimed.
+- **Contribution type:** Simulated documentation update.
+
+December 18 is a rest day in the project schedule. This entry records the preparation date for WBS 4.4.
