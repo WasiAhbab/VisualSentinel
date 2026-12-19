@@ -73,3 +73,11 @@ _Add entries through reviewed feature-branch pull requests. Do not add an entry 
 - **Contribution type:** Simulated documentation update.
 
 December 18 is a rest day in the project schedule. This entry records the preparation date for WBS 4.4.
+
+### 19 December 2026 — Wasi Ahbab — WBS 4.7
+
+- **Scheduled:** 19–20 December 2026
+- **Task:** Review frontend/backend defects and prepare release candidate documentation.
+- **Evidence:** [Release readiness draft](docs/planning/WBS-4.7-Release-Readiness.md) and [demo guide](docs/planning/VisualSentinel-Demo-Guide.md).
+- **Status:** Initial defect review and demo documentation prepared. Tester findings, verified fixes and release approval remain pending.
+- **Contribution type:** Simulated documentation update.
