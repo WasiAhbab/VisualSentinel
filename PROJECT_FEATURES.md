@@ -81,3 +81,4 @@ December 18 is a rest day in the project schedule. This entry records the prepar
 - **Evidence:** [Release readiness draft](docs/planning/WBS-4.7-Release-Readiness.md) and [demo guide](docs/planning/VisualSentinel-Demo-Guide.md).
 - **Status:** Initial defect review and demo documentation prepared. Tester findings, verified fixes and release approval remain pending.
 - **Contribution type:** Simulated documentation update.
+- **16 December 2026 — WBS-3.7 (Sabiha Sabrin Raham):** Test timeout, mismatches, run persistence and speed (TC-07, TC-14, TC-15; no runnable build in repo). — *Simulated documentation update*
