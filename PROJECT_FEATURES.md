@@ -81,3 +81,11 @@ December 18 is a rest day in the project schedule. This entry records the prepar
 - **Evidence:** [Release readiness draft](docs/planning/WBS-4.7-Release-Readiness.md) and [demo guide](docs/planning/VisualSentinel-Demo-Guide.md).
 - **Status:** Initial defect review and demo documentation prepared. Tester findings, verified fixes and release approval remain pending.
 - **Contribution type:** Simulated documentation update.
+- **13 December 2026 — WBS-2.8 (Sabiha Sabrin Raham):** Test baseline capture and missing/error behavior (TC-03, TC-13; no runnable build in repo). — *Simulated documentation update*
+
+### 21 December 2026 — Wasi Ahbab — Submission milestone
+
+- **Task:** Review final submission materials and record assigned test cases.
+- **Evidence:** [Submission checklist](docs/planning/Final-Submission-21-Dec.md) and [TC-21 / TC-22](docs/testing/Wasi-Test-Cases.md).
+- **Status:** Documentation prepared. Test execution and faculty submission remain unconfirmed.
+- **Contribution type:** Submission documentation.
